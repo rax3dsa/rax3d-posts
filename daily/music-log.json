@@ -9,5 +9,16 @@
   "seed": 79286,
   "id": "drip#colors",
   "cat": "إكسسوارات القهوة"
+ },
+ {
+  "root": 8,
+  "mode": "dorian",
+  "bpm": 106,
+  "inst": "pluck",
+  "pattern": "sparkle",
+  "prog": 4,
+  "seed": 56656,
+  "id": "wasteddg",
+  "cat": "ألعاب وقيمرز"
  }
 ]
