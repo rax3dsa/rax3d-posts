@@ -20,5 +20,16 @@
   "seed": 56656,
   "id": "wasteddg",
   "cat": "ألعاب وقيمرز"
+ },
+ {
+  "root": 6,
+  "mode": "dorian",
+  "bpm": 121,
+  "inst": "synth",
+  "pattern": "arp-up",
+  "prog": 0,
+  "seed": 52186,
+  "id": "batspin",
+  "cat": "ألعاب وقيمرز"
  }
 ]
