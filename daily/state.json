@@ -2,7 +2,8 @@
  "used": [
   "drip",
   "wasteddg",
-  "batspin"
+  "batspin",
+  "nutbowl"
  ],
  "history": [
   {
@@ -25,6 +26,13 @@
    "mode": "daily",
    "reason": "new product",
    "video": "daily/2026-12-02-batspin-daily/batspin.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "id": "nutbowl",
+   "mode": "daily",
+   "reason": "new product",
+   "video": "daily/2026-12-05-nutbowl-daily/nutbowl.mp4"
   }
  ]
 }

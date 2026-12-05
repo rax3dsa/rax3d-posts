@@ -31,5 +31,16 @@
   "seed": 52186,
   "id": "batspin",
   "cat": "ألعاب وقيمرز"
+ },
+ {
+  "root": 2,
+  "mode": "mixolydian",
+  "bpm": 100,
+  "inst": "bell",
+  "pattern": "arp-down",
+  "prog": 4,
+  "seed": 95326,
+  "id": "nutbowl",
+  "cat": "سناك وضيافة"
  }
 ]
