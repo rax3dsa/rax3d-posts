@@ -3,7 +3,8 @@
   "drip",
   "wasteddg",
   "batspin",
-  "nutbowl"
+  "nutbowl",
+  "filtrack"
  ],
  "history": [
   {
@@ -33,6 +34,13 @@
    "mode": "daily",
    "reason": "new product",
    "video": "daily/2026-12-05-nutbowl-daily/nutbowl.mp4"
+  },
+  {
+   "date": "2026-12-09",
+   "id": "filtrack",
+   "mode": "daily",
+   "reason": "new product",
+   "video": "daily/2026-12-09-filtrack-daily/filtrack.mp4"
   }
  ]
 }

@@ -42,5 +42,16 @@
   "seed": 95326,
   "id": "nutbowl",
   "cat": "سناك وضيافة"
+ },
+ {
+  "root": 6,
+  "mode": "dorian",
+  "bpm": 82,
+  "inst": "pluck",
+  "pattern": "arp-pingpong",
+  "prog": 0,
+  "seed": 17814,
+  "id": "filtrack",
+  "cat": "إكسسوارات القهوة"
  }
 ]
