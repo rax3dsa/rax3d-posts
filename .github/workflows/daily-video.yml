@@ -32,6 +32,17 @@ jobs:
           repository: rax3dsa/rax3d-shop
           path: shop
           ref: main
+      - name: Checkout the video tools (private data repo)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: rax3dsa/rax3d-data
+          token: ${{ secrets.DATA_REPO_TOKEN }}
+          path: data
+          sparse-checkout: tools/daily-video
+      - name: Place the video tools next to the shop files
+        run: |
+          mkdir -p shop/tools
+          cp -r data/tools/daily-video shop/tools/daily-video
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 20
